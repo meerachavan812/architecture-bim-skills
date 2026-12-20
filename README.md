@@ -15,6 +15,7 @@ Compatible with **Google Antigravity**, **Claude Code**, **Cursor**, **Codex**, 
 | **Revit & BIM Automation** | Revit 2024 + IFC4 + DWG/DXF linking, `ExternalEvent` transaction safety, ISO 19650 auditing | [skills/revit-bim-automation/SKILL.md](skills/revit-bim-automation/SKILL.md) |
 | **AutoCAD Plotting & Drafting** | Headless `accoreconsole.exe` `.scr` automation, layer standards, `.dwg`/`.dxf` export | [skills/autocad-plotting-drafting/SKILL.md](skills/autocad-plotting-drafting/SKILL.md) |
 | **BIM MCP Ecosystem** | Connecting Revit, AutoCAD, and IFC4 with open-source MCP servers safely | [skills/bim-mcp-ecosystem/SKILL.md](skills/bim-mcp-ecosystem/SKILL.md) |
+| **SketchUp Live Control** | Live Ruby TCP/JSON bridge (`ag_sketchup_bridge.rb`), `-RubyStartup` batching, editable Groups/Tags | [skills/sketchup-live-control/SKILL.md](skills/sketchup-live-control/SKILL.md) |
 
 ---
 
